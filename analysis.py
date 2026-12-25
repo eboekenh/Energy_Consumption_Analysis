@@ -37,7 +37,9 @@ class EnergyAnalyzer:
     def generate_sample_data(self, days=365):
         """Generate sample energy consumption data for demonstration"""
         np.random.seed(42)
-        dates = pd.date_range(end=datetime.now(), periods=days*24, freq='H')
+        # Start at midnight, so that the hourly pattern matches the clock
+        end = pd.Timestamp.now().normalize() - pd.Timedelta(hours=1)
+        dates = pd.date_range(end=end, periods=days*24, freq='h')
         
         # Simulate realistic energy consumption patterns
         hourly_pattern = np.array([50, 45, 42, 40, 38, 40, 55, 75, 90, 95,
