@@ -5,7 +5,7 @@
 
 A comprehensive Python-based energy consumption analysis tool that processes, analyzes, and visualizes energy usage patterns from public data sources.
 
-**Live demo:** [ecems-energy-analysis.streamlit.app](https://ecems-energy-analysis.streamlit.app), with simulated sample data or your own CSV file. The interface is available in English and German.
+**Live demo:** [ecems-energy-analysis.streamlit.app](https://ecems-energy-analysis.streamlit.app), with simulated sample data or your own CSV file.
 
 ## 💡 Project Overview
 
