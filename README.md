@@ -7,6 +7,8 @@ A comprehensive Python-based energy consumption analysis tool that processes, an
 
 **Live demo:** [ecems-energy-analysis.streamlit.app](https://ecems-energy-analysis.streamlit.app), with simulated sample data or your own CSV file.
 
+> **Demo asleep?** Streamlit puts the app to sleep after 12 hours without visitors. Click **"Yes, get this app back up!"** and it opens after a short wait.
+
 ## 💡 Project Overview
 
 This project provides data-driven insights into energy consumption patterns through statistical analysis and visualization. It's designed to work with real-world energy datasets from sources like SMARD (Bundesnetzagentur), Open Power System Data, and other public energy databases.
